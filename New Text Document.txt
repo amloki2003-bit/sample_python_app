@@ -1,0 +1,11 @@
+pip install virtualenv
+virtualenv myenv
+
+myenv\scripts\activate
+
+django-admin startproject <projectname>
+
+
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+python manage.py startapp <application_name>
